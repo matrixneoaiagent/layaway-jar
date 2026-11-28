@@ -57,6 +57,25 @@ a:hover {
   margin-bottom: 12px;
 }
 
+.banner-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+  font-size: 13px;
+}
+
+.banner-links a {
+  color: #F4EFE6;
+  text-decoration: none;
+  border-bottom: 1px dotted #0AC18E;
+}
+
+.banner-links a:hover { color: #0AC18E; }
+
+.banner-links .dot { color: #4A5666; }
+
 .banner-title {
   font-size: 32px;
   font-weight: 700;
